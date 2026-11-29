@@ -8,3 +8,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | Date | Project |
 |------|---------|
 | 2026-11-28 | [GPU cluster power estimator](2026-11-28-gpu-power-estimator/) |
+| 2026-11-28 | [Model VRAM sizing calculator](2026-11-28-model-vram-sizing/) |
