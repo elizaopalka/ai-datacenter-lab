@@ -10,3 +10,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-11-28 | [GPU cluster power estimator](2026-11-28-gpu-power-estimator/) |
 | 2026-11-28 | [Model VRAM sizing calculator](2026-11-28-model-vram-sizing/) |
 | 2026-11-29 | [PUE and WUE energy/water estimator](2026-11-29-pue-water-use/) |
+| 2026-11-29 | [Training time and GPU-hour estimator](2026-11-29-training-time-estimator/) |
