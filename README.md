@@ -1,0 +1,10 @@
+# AI Data Center Lab
+
+Small daily projects exploring the infrastructure behind AI: power, cooling,
+GPUs, networking, siting and sustainability.
+
+Each folder is one day's project, named `YYYY-MM-DD-topic`.
+
+| Date | Project |
+|------|---------|
+| 2026-11-28 | [GPU cluster power estimator](2026-11-28-gpu-power-estimator/) |
