@@ -13,3 +13,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-11-29 | [Training time and GPU-hour estimator](2026-11-29-training-time-estimator/) |
 | 2026-11-29 | [KV cache sizing calculator](2026-11-29-kv-cache-sizing/) |
 | 2026-11-30 | [Checkpoint interval and failure overhead estimator](2026-11-30-checkpoint-interval/) |
+| 2026-11-30 | [All-reduce network time estimator](2026-11-30-allreduce-bandwidth/) |
