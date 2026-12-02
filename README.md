@@ -19,3 +19,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-01 | [UPS battery and backup generator sizing estimator](2026-12-01-backup-power-sizing/) |
 | 2026-12-01 | [Training run carbon footprint estimator](2026-12-01-training-carbon/) |
 | 2026-12-02 | [Data center heat reuse estimator](2026-12-02-heat-reuse/) |
+| 2026-12-02 | [Data center construction cost estimator](2026-12-02-construction-cost/) |
