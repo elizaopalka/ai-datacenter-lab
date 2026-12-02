@@ -17,3 +17,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-11-30 | [Tokens-per-dollar inference cost estimator](2026-11-30-tokens-per-dollar/) |
 | 2026-12-01 | [Rack cooling air vs liquid flow calculator](2026-12-01-rack-cooling-flow/) |
 | 2026-12-01 | [UPS battery and backup generator sizing estimator](2026-12-01-backup-power-sizing/) |
+| 2026-12-01 | [Training run carbon footprint estimator](2026-12-01-training-carbon/) |
