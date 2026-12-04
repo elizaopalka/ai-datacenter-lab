@@ -23,3 +23,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-02 | [Fat-tree network sizing calculator](2026-12-02-fat-tree-sizing/) |
 | 2026-12-03 | [SMR nuclear power sizing estimator](2026-12-03-smr-power-sizing/) |
 | 2026-12-03 | [Rack power density planner](2026-12-03-rack-density-planner/) |
+| 2026-12-03 | [GPU cluster goodput and utilization estimator](2026-12-03-cluster-goodput/) |
