@@ -25,3 +25,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-03 | [Rack power density planner](2026-12-03-rack-density-planner/) |
 | 2026-12-03 | [GPU cluster goodput and utilization estimator](2026-12-03-cluster-goodput/) |
 | 2026-12-04 | [Renewable PPA sizing estimator](2026-12-04-renewable-ppa-sizing/) |
+| 2026-12-04 | [Inference fleet sizing estimator](2026-12-04-inference-fleet-sizing/) |
