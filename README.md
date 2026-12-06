@@ -28,3 +28,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-04 | [Inference fleet sizing estimator](2026-12-04-inference-fleet-sizing/) |
 | 2026-12-05 | [Data center site selection scorer](2026-12-05-site-selection-scorer/) |
 | 2026-12-05 | [Wafer die yield and cost estimator](2026-12-05-wafer-die-yield/) |
+| 2026-12-05 | [Grid interconnection and substation sizing estimator](2026-12-05-grid-interconnection/) |
