@@ -30,3 +30,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-05 | [Wafer die yield and cost estimator](2026-12-05-wafer-die-yield/) |
 | 2026-12-05 | [Grid interconnection and substation sizing estimator](2026-12-05-grid-interconnection/) |
 | 2026-12-06 | [LLM decode throughput roofline estimator](2026-12-06-decode-roofline/) |
+| 2026-12-06 | [Rack busbar voltage comparison](2026-12-06-busbar-voltage/) |
