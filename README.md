@@ -32,3 +32,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-06 | [LLM decode throughput roofline estimator](2026-12-06-decode-roofline/) |
 | 2026-12-06 | [Rack busbar voltage comparison](2026-12-06-busbar-voltage/) |
 | 2026-12-06 | [Optical interconnect power estimator](2026-12-06-optics-power/) |
+| 2026-12-07 | [GPU rent vs buy break-even calculator](2026-12-07-gpu-rent-vs-buy/) |
