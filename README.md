@@ -36,3 +36,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-07 | [Training power swing estimator](2026-12-07-training-power-swings/) |
 | 2026-12-07 | [Cooling ride-through estimator](2026-12-07-cooling-ride-through/) |
 | 2026-12-08 | [Model cold-start estimator](2026-12-08-model-cold-start/) |
+| 2026-12-08 | [Free-cooling hours estimator](2026-12-08-free-cooling-hours/) |
