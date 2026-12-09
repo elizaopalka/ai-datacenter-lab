@@ -38,3 +38,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-08 | [Model cold-start estimator](2026-12-08-model-cold-start/) |
 | 2026-12-08 | [Free-cooling hours estimator](2026-12-08-free-cooling-hours/) |
 | 2026-12-08 | [Spare parts sizing estimator](2026-12-08-spare-parts-sizing/) |
+| 2026-12-09 | [Pipeline-parallel bubble estimator](2026-12-09-pipeline-bubble/) |
