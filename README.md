@@ -43,3 +43,4 @@ Each folder is one day's project, named `YYYY-MM-DD-topic`.
 | 2026-12-09 | [GPU cluster job queue wait estimator](2026-12-09-job-queue-wait/) |
 | 2026-12-10 | [Speculative decoding speedup estimator](2026-12-10-speculative-decoding/) |
 | 2026-12-10 | [Mixture-of-experts memory vs compute estimator](2026-12-10-moe-memory-compute/) |
+| 2026-12-10 | [Power redundancy (N+1 vs 2N) availability estimator](2026-12-10-power-redundancy/) |
